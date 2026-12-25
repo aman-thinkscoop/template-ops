@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="362" viewBox="0 0 960 362" role="img" aria-labelledby="title description">
+  <title id="title">Preview and confirmation over stdio</title>
+  <desc id="description">The MCP client asks the server for a preview. After validation the mock provider returns a snapshot and change ID. The client reviews it and may stop. Only a separate confirmation triggers checks for expiry and conflicts followed by a write to memory.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 17px; fill: #d5e4ef }
+    .heading { font-size: 20px; font-weight: 700; fill: #f4f8fc }
+    .lane { fill: none; stroke: #476475; stroke-width: 2 }
+    .request { stroke: #8bcaff; stroke-width: 2; marker-end: url(#forward) }
+    .reply { stroke: #71e1bf; stroke-width: 2; stroke-dasharray: 7 5; marker-end: url(#back) }
+  </style>
+  <defs>
+    <marker id="forward" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10Z" fill="#8bcaff"/>
+    </marker>
+    <marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10Z" fill="#71e1bf"/>
+    </marker>
+  </defs>
+  <rect width="960" height="362" rx="18" fill="#0c1c2a"/>
+  <g text-anchor="middle">
+    <path class="lane" d="M128 55 V343 M480 55 V343 M832 55 V343"/>
+    <rect x="24" y="16" width="208" height="44" rx="8" fill="#21364a"/>
+    <rect x="376" y="16" width="208" height="44" rx="8" fill="#142e46"/>
+    <rect x="728" y="16" width="208" height="44" rx="8" fill="#103533"/>
+    <text x="128" y="45" class="heading">MCP client</text>
+    <text x="480" y="45" class="heading">Python server</text>
+    <text x="832" y="45" class="heading">Mock provider</text>
+    <text x="304" y="82">Request a preview</text>
+    <path d="M129 92 H478" class="request"/>
+    <text x="656" y="105">Pass the validated draft</text>
+    <path d="M481 115 H830" class="request"/>
+    <text x="656" y="137">Stage a snapshot and ID</text>
+    <path d="M831 147 H482" class="reply"/>
+    <text x="304" y="160">Return before, after and ID</text>
+    <path d="M479 170 H130" class="reply"/>
+    <rect x="24" y="185" width="912" height="42" rx="7" fill="#332e29"/>
+    <text x="480" y="212" font-weight="700" style="fill:#ffd18a">Review the preview. Stop here to leave the template unchanged.</text>
+    <text x="304" y="250">Send ID and confirm = true</text>
+    <path d="M129 260 H478" class="request"/>
+    <text x="656" y="273">Check expiry and conflicts</text>
+    <path d="M481 283 H830" class="request"/>
+    <text x="656" y="305">Save once as PENDING</text>
+    <path d="M831 315 H482" class="reply"/>
+    <text x="304" y="328">Return the saved template</text>
+    <path d="M479 338 H130" class="reply"/>
+  </g>
+</svg>

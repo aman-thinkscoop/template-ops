@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="448" viewBox="0 0 960 448" role="img" aria-labelledby="title description">
+  <title id="title">How the project owner directed three independent coding agents</title>
+  <desc id="description">The owner approved the design and the coordinator supplied shared contracts. Agent A built the MCP server, B the provider and C the tests. The owner requested schema and test changes from A and C and accepted B unchanged. The owner reviewed the revised work and approved integration.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #f4f8fc }
+    .heading { font-size: 21px; font-weight: 700 }
+    .body { font-size: 17px; fill: #b9cbd9 }
+    .label { font-size: 15px; font-weight: 700; letter-spacing: 1.7px }
+    .action { font-size: 18px; font-weight: 700 }
+    .blue { fill: #8bcaff } .mint { fill: #71e1bf } .gold { fill: #ffd18a }
+    .path { stroke: #597485; stroke-width: 2; fill: none }
+  </style>
+  <rect width="960" height="448" rx="18" fill="#0c1c2a"/>
+  <g class="path">
+    <path d="M480 64 V84 H176 Q166 84 166 94 V110 M480 84 H784 Q794 84 794 94 V110 M480 84 V110"/>
+    <path d="M166 202 V235 M480 202 V235 M794 202 V235"/>
+    <path d="M166 277 V304 M480 277 V304 M794 277 V304"/>
+    <path d="M166 356 V370 Q166 380 176 380 H784 Q794 380 794 370 V356 M480 356 V400"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="480" y="32" class="heading">The project owner approved the design</text>
+    <text x="480" y="55" class="body">The coordinator gave each agent the same tool contracts and a separate workspace.</text>
+    <g>
+      <rect x="24" y="110" width="284" height="92" rx="10" fill="#142e46" stroke="#375f83"/>
+      <text x="166" y="135" class="label blue">AGENT A</text>
+      <text x="166" y="161" class="heading">MCP server</text>
+      <text x="166" y="185" class="body">Tool schemas and validation</text>
+    </g>
+    <g>
+      <rect x="338" y="110" width="284" height="92" rx="10" fill="#103533" stroke="#2b675b"/>
+      <text x="480" y="135" class="label mint">AGENT B</text>
+      <text x="480" y="161" class="heading">Mock provider</text>
+      <text x="480" y="185" class="body">State, conflicts and outages</text>
+    </g>
+    <g>
+      <rect x="652" y="110" width="284" height="92" rx="10" fill="#332e29" stroke="#796140"/>
+      <text x="794" y="135" class="label gold">AGENT C</text>
+      <text x="794" y="161" class="heading">Tests and security</text>
+      <text x="794" y="185" class="body">Independent contract checks</text>
+    </g>
+    <rect x="24" y="228" width="912" height="50" rx="9" fill="#21364a"/>
+    <text x="480" y="260" font-size="19"><tspan font-weight="700">First review</tspan><tspan fill="#cee0ed">  ·  One test failed and the advertised schema allowed invalid requests</tspan></text>
+    <rect x="24" y="304" width="284" height="52" rx="9" fill="#142e46"/>
+    <rect x="338" y="304" width="284" height="52" rx="9" fill="#103533"/>
+    <rect x="652" y="304" width="284" height="52" rx="9" fill="#332e29"/>
+    <text x="166" y="336" class="action blue">Tighten the schema</text>
+    <text x="480" y="336" class="action mint">Accept unchanged</text>
+    <text x="794" y="336" class="action gold">Revise and extend tests</text>
+    <path d="M473 395 L480 402 L487 395" stroke="#8ca4b8" stroke-width="2" fill="none"/>
+    <text x="480" y="429" class="heading">The owner reviewed the revisions and approved integration</text>
+  </g>
+</svg>
