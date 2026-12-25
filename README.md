@@ -5,6 +5,8 @@ TemplateOps is a local [Model Context Protocol](https://modelcontextprotocol.io/
 with three tools and an in-memory simulated provider. It needs no credentials and cannot
 send messages.
 
+[Watch the 52-second demo](docs/templateops-demo.mp4) · Silent MP4 with animated explanations and recorded terminal output.
+
 ## Run the demo
 
 Use Python 3.12 or newer. From the repository root on macOS or Linux, run the following.

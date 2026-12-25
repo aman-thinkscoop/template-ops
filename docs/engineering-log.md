@@ -87,6 +87,6 @@ local dependency wheels and no package index access. The package loaded from the
 environment's site-packages directory. Dependency checks, the complete test suite,
 Ruff and the demo passed. The installed metadata included the README and MIT license.
 
-The project owner approved public release under `aman-thinkscoop/TemplateOps` after
+The project owner approved public release under `aman-thinkscoop/template-ops` after
 reviewing the integrated project. The release checks cover the files selected for
-publication, commit attribution and the [GitHub Actions test run](https://github.com/aman-thinkscoop/TemplateOps/actions/workflows/ci.yml).
+publication, commit attribution and the [GitHub Actions workflow](https://github.com/aman-thinkscoop/template-ops/actions/workflows/ci.yml).
